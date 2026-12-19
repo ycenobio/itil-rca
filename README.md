@@ -1,3 +1,5 @@
+[![ITIL RCA CI](https://github.com)](https://github.com)
+
 # Automated ITIL Post-Incident RCA & Timeline Generator (`itil-rca`)
 **Author:** Yovanny Cenobio  
 **Focus:** Security Operations (SecOps), Incident Response (NIST SP 800-61), & ITIL 4 Incident Management
